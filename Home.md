@@ -17,3 +17,9 @@ Mat reflection(const Mat &src) {
     return res;
 }
 ```
+
+```Qt
+void hahaha() {
+    qDebug() << QString("hahaha");
+}
+```
